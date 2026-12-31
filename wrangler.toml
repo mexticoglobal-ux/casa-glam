@@ -1,0 +1,17 @@
+name = "casa-glam-club"
+main = "src/worker.js"
+compatibility_date = "2026-10-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = true
+
+[[durable_objects.bindings]]
+name = "CLUB"
+class_name = "Club"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Club"]
